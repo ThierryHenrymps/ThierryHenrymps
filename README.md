@@ -1,93 +1,90 @@
- <div align="center">
+<div align="center">
 
-# **Thierry Henry Moreira Pimenta Silva**
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,50:7B2FF7,100:FF8C42&height=140&section=header&text=Thierry%20Henry&fontSize=40&fontColor=ffffff&fontAlignY=35" />
 
-### Desenvolvedor Java | Back-end e Desenvolvimento Web
+### Desenvolvedor Java · Back-end e Web
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thierry-henry-moreira-pimenta-silva-5a1802433/)
+Estudante de Técnico em Informática na **UFCI-MG**, focado em **Java, Spring Boot, APIs REST e Integração de IA**
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thierry-henry-moreira-pimenta-silva-5a1802433/)
+[![GitHub](https://img.shields.io/badge/GitHub-222222?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ThierryHenrymps)
 
 </div>
 
 ---
 
-## hey there 👋
+## 👋 Sobre mim
 
-Oi! Sou estudante de **Técnico em Informática na UFCI-MG** e estou me desenvolvendo na área de programação, principalmente com **Java, Spring Boot e desenvolvimento de APIs REST**.
+Sou o **Thierry Henry Moreira Pimenta Silva** e aprendo construindo. Gosto de pegar uma ideia e levar até o deploy: modelar o banco, escrever a API, proteger com autenticação e ligar tudo a um front-end.
 
-Gosto de aprender criando projetos na prática, explorando novas tecnologias e buscando melhorar minhas habilidades em desenvolvimento back-end e web.
+- 🔭 Atualmente desenvolvendo o **KeyUp**, um cofre de senhas com criptografia no navegador
+- 🌱 Estudando segurança em APIs, testes automatizados e deploy com Docker
+- 💬 Pode falar comigo sobre Java, Spring Boot, APIs REST e banco de dados
 
-## 🛠️ Language and tools
+## 🚀 Projeto em destaque
 
-<div align="left">
+### 🔐 KeyUp
+Gerenciador de senhas **zero-knowledge**: senhas, notas e arquivos são criptografados no navegador antes de chegar ao servidor, então nem a API consegue ler o conteúdo.
 
-**Linguagens**
+- API REST em **Java 21 + Spring Boot**, com autenticação **JWT** e limite de tentativas de login
+- Banco **PostgreSQL** versionado com **Flyway**
+- Front-end em **React + TypeScript (Vite)**
+- Deploy com **Docker**
+
+[![Ver projeto](https://img.shields.io/badge/Ver_projeto-222222?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ThierryHenrymps/KeyUp)
+
+## 💻 Outros projetos
+
+| Projeto | Descrição | Stack |
+|---|---|---|
+| [**VickBooks**](https://github.com/ThierryHenrymps/VickBook) | Plataforma de livros digitais com API, gerenciamento de livros e autenticação | Java · Spring Boot |
+| [**AGTStock**](https://github.com/ThierryHenrymps/Projeto-AGTstock) | Sistema de controle de produtos e movimentações de estoque | Java · SQL |
+| [**Tower Rush**](https://github.com/ThierryHenrymps/tower-rush) | Jogo mobile de empilhar blocos, com pontuação progressiva, feito no Bootcamp Itaú | Kotlin · Jetpack Compose |
+
+## 🛠️ Tecnologias
+
+**Back-end**
 
 ![Java](https://img.shields.io/badge/Java-222222?style=for-the-badge&logo=openjdk&logoColor=ED8B00)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-222222?style=for-the-badge&logo=springboot&logoColor=6DB33F)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-222222?style=for-the-badge&logo=postgresql&logoColor=4169E1)
+![MySQL](https://img.shields.io/badge/MySQL-222222?style=for-the-badge&logo=mysql&logoColor=4479A1)
+![Docker](https://img.shields.io/badge/Docker-222222?style=for-the-badge&logo=docker&logoColor=2496ED)
+
+**Front-end**
+
 ![JavaScript](https://img.shields.io/badge/JavaScript-222222?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![TypeScript](https://img.shields.io/badge/TypeScript-222222?style=for-the-badge&logo=typescript&logoColor=3178C6)
+![React](https://img.shields.io/badge/React-222222?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![HTML5](https://img.shields.io/badge/HTML5-222222?style=for-the-badge&logo=html5&logoColor=E34F26)
 ![CSS3](https://img.shields.io/badge/CSS3-222222?style=for-the-badge&logo=css3&logoColor=1572B6)
+
+**Mobile**
+
 ![Kotlin](https://img.shields.io/badge/Kotlin-222222?style=for-the-badge&logo=kotlin&logoColor=7F52FF)
-![SQL](https://img.shields.io/badge/SQL-222222?style=for-the-badge&logo=postgresql&logoColor=4169E1)
-
-**Frameworks e tecnologias**
-
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-222222?style=for-the-badge&logo=springboot&logoColor=6DB33F)
-![React](https://img.shields.io/badge/React-222222?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-222222?style=for-the-badge&logo=jetpackcompose&logoColor=4285F4)
-![MySQL](https://img.shields.io/badge/MySQL-222222?style=for-the-badge&logo=mysql&logoColor=4479A1)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-222222?style=for-the-badge&logo=postgresql&logoColor=4169E1)
 
-**IDEs e ferramentas**
+**Ferramentas**
 
+![Git](https://img.shields.io/badge/Git-222222?style=for-the-badge&logo=git&logoColor=F05032)
 ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-222222?style=for-the-badge&logo=intellijidea&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-222222?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC)
-![NetBeans](https://img.shields.io/badge/NetBeans-222222?style=for-the-badge&logo=apachenetbeanside&logoColor=1B6AC6)
 ![Android Studio](https://img.shields.io/badge/Android_Studio-222222?style=for-the-badge&logo=androidstudio&logoColor=3DDC84)
-![Git](https://img.shields.io/badge/Git-222222?style=for-the-badge&logo=git&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/GitHub-222222?style=for-the-badge&logo=github&logoColor=white)
+![NetBeans](https://img.shields.io/badge/NetBeans-222222?style=for-the-badge&logo=apachenetbeanside&logoColor=1B6AC6)
 
-</div>
+## 📚 Formação
 
-## 💻 Projetos
-
-### AGTStock
-Sistema para controle de produtos e movimentações de estoque.
-
-[![GitHub](https://img.shields.io/badge/Ver_Projeto-222222?style=for-the-badge&logo=github)](https://github.com/ThierryHenrymps/Projeto-AGTstock)
-
-### VickBooks
-Plataforma de livros digitais com API, gerenciamento de livros e autenticação.
-
-[![GitHub](https://img.shields.io/badge/Ver_Projeto-222222?style=for-the-badge&logo=github)](https://github.com/ThierryHenrymps/VickBook)
-
-### Tower Rush
-Jogo mobile desenvolvido para o Bootcamp Itaú, utilizando Kotlin e Jetpack Compose. O projeto explora mecânicas de empilhamento de blocos, progressão de pontuação e recursos interativos.
-
-[![GitHub](https://img.shields.io/badge/Ver_Projeto-222222?style=for-the-badge&logo=github)](https://github.com/ThierryHenrymps/tower-rush)
-
-## 📚 Formação e estudos
-
-- Técnico em Informática — CEFET-MG
-- Formação Front-end: HTML, CSS, JavaScript, React e + — Udemy
-- Java + Spring Boot — Udemy
-- APIs REST, JPA, JWT e OAuth2
-- Bootcamp Itaú — Java com Inteligência Artificial
+- 🎓 **Técnico em Informática** · UFCI-MG
+- ☕ **Bootcamp Itaú** · Java com Inteligência Artificial
+- 📘 **Java + Spring Boot** · Udemy (APIs REST, JPA, JWT e OAuth2)
+- 🎨 **Formação Front-end** · Udemy (HTML, CSS, JavaScript e React)
 
 ---
 
 <div align="center">
 
-### Vamos nos conectar?
-
-[![GitHub](https://img.shields.io/badge/GitHub-222222?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ThierryHenrymps)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-222222?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/thierry-henry-moreira-pimenta-silva-5a1802433/)
-
 *Aprendendo, desenvolvendo e evoluindo um projeto de cada vez.*
-<div align="center">
- <img
-  width="100%"
-  src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,50:7B2FF7,100:FF8C42&height=120&section=footer"
-/>
-</div>
-</div>
 
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,50:7B2FF7,100:FF8C42&height=120&section=footer" />
+
+</div>
