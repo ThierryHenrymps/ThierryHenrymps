@@ -78,6 +78,7 @@ Gerenciador de senhas **zero-knowledge**: senhas, notas e arquivos são criptogr
 - ☕ **Bootcamp Itaú** · Java com Inteligência Artificial
 - 📘 **Java + Spring Boot** · Udemy (APIs REST, JPA, JWT e OAuth2)
 - 🎨 **Formação Front-end** · Udemy (HTML, CSS, JavaScript e React)
+- 🤖 **Formação Engenheiro de IA** · Udemy (Formação Engenheiro de IA Generativa 2027: IA na Prática)
 
 ---
 
