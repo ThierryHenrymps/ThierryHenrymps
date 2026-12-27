@@ -1,91 +1,107 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,50:7B2FF7,100:FF8C42&height=140&section=header&text=Thierry%20Henry&fontSize=40&fontColor=ffffff&fontAlignY=35" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0F0C29,50:302B63,100:7B2FF7&height=200&section=header&text=Thierry%20Henry&fontSize=52&fontColor=ffffff&desc=Desenvolvedor%20Java%20%C2%B7%20Back-end%20e%20Web&descSize=18&descAlignY=70" />
 
-### Desenvolvedor Java · Back-end e Web
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=800&color=7B2FF7&center=true&vCenter=true&width=600&lines=Java+%2B+Spring+Boot;APIs+REST+seguras+com+JWT;Do+banco+de+dados+ao+deploy;Integra%C3%A7%C3%A3o+de+IA+em+projetos+reais)](https://github.com/ThierryHenrymps)
 
-Estudante de Técnico em Informática na **UFCI-MG**, focado em **Java, Spring Boot, APIs REST e Integração de IA**
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thierry-henry-moreira-pimenta-silva-5a1802433/)
-[![GitHub](https://img.shields.io/badge/GitHub-222222?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ThierryHenrymps)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thierry-henry-moreira-pimenta-silva-5a1802433/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ThierryHenrymps)
 
 </div>
 
----
+## 👨‍💻 Quem sou eu
 
-## 👋 Sobre mim
+```java
+public class ThierryHenry {
 
-Sou o **Thierry Henry Moreira Pimenta Silva** e aprendo construindo. Gosto de pegar uma ideia e levar até o deploy: modelar o banco, escrever a API, proteger com autenticação e ligar tudo a um front-end.
+    String nome      = "Thierry Henry Moreira Pimenta Silva";
+    String formacao  = "Técnico em Informática · UFCI-MG";
+    String foco      = "Back-end com Java e Spring Boot";
+    String projeto   = "KeyUp, um cofre de senhas zero-knowledge";
 
-- 🔭 Atualmente desenvolvendo o **KeyUp**, um cofre de senhas com criptografia no navegador
-- 🌱 Estudando segurança em APIs, testes automatizados e deploy com Docker
-- 💬 Pode falar comigo sobre Java, Spring Boot, APIs REST e banco de dados
+    String[] estudando = {
+        "Segurança em APIs",
+        "Testes automatizados",
+        "Deploy com Docker"
+    };
 
-## 🚀 Projeto em destaque
+    String comoAprendo() {
+        return "Construindo: da modelagem do banco até o deploy.";
+    }
+}
+```
 
-### 🔐 KeyUp
-Gerenciador de senhas **zero-knowledge**: senhas, notas e arquivos são criptografados no navegador antes de chegar ao servidor, então nem a API consegue ler o conteúdo.
+## 🚀 Projetos
 
-- API REST em **Java 21 + Spring Boot**, com autenticação **JWT** e limite de tentativas de login
-- Banco **PostgreSQL** versionado com **Flyway**
-- Front-end em **React + TypeScript (Vite)**
-- Deploy com **Docker**
+### 🔐 [KeyUp](https://github.com/ThierryHenrymps/KeyUp)
 
-[![Ver projeto](https://img.shields.io/badge/Ver_projeto-222222?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ThierryHenrymps/KeyUp)
+> Gerenciador de senhas **zero-knowledge**: tudo é criptografado no navegador, e nem a API consegue ler o conteúdo.
 
-## 💻 Outros projetos
+- 🛡️ Autenticação **JWT** e limite de tentativas de login
+- 🗄️ **PostgreSQL** versionado com **Flyway**
+- 🖥️ Front-end em **React + TypeScript (Vite)**
+- 🐳 Deploy com **Docker**
 
-| Projeto | Descrição | Stack |
-|---|---|---|
-| [**VickBooks**](https://github.com/ThierryHenrymps/VickBook) | Plataforma de livros digitais com API, gerenciamento de livros e autenticação | Java · Spring Boot |
-| [**AGTStock**](https://github.com/ThierryHenrymps/Projeto-AGTstock) | Sistema de controle de produtos e movimentações de estoque | Java · SQL |
-| [**Tower Rush**](https://github.com/ThierryHenrymps/tower-rush) | Jogo mobile de empilhar blocos, com pontuação progressiva, feito no Bootcamp Itaú | Kotlin · Jetpack Compose |
+`Java 21` `Spring Boot` `PostgreSQL` `React` `TypeScript` `Docker`
+
+### 🏰 [Tower Rush](https://github.com/ThierryHenrymps/tower-rush)
+
+> Jogo Android de empilhar blocos, iniciado no Bootcamp Itaú e atualmente em **teste fechado no Google Play**.
+
+- 🧙 Magos com animações e magias próprias
+- ⚔️ Duelo 1v1 contra o bot, com 6 arenas
+- 🎁 Passe de batalha gratuito, com recompensas
+
+`Kotlin` `Android`
+
+### 📖 [VickBooks](https://github.com/ThierryHenrymps/VickBook)
+
+> Plataforma de livros digitais com API, gerenciamento de livros e autenticação.
+
+`Java` `Spring Boot`
+
+### 📦 [AGTStock](https://github.com/ThierryHenrymps/Projeto-AGTstock)
+
+> Sistema de controle de produtos e movimentações de estoque.
+
+`Java` `SQL`
 
 ## 🛠️ Tecnologias
 
-**Back-end**
+<div align="center">
 
-![Java](https://img.shields.io/badge/Java-222222?style=for-the-badge&logo=openjdk&logoColor=ED8B00)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-222222?style=for-the-badge&logo=springboot&logoColor=6DB33F)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-222222?style=for-the-badge&logo=postgresql&logoColor=4169E1)
-![MySQL](https://img.shields.io/badge/MySQL-222222?style=for-the-badge&logo=mysql&logoColor=4479A1)
-![Docker](https://img.shields.io/badge/Docker-222222?style=for-the-badge&logo=docker&logoColor=2496ED)
+**Back-end e banco de dados**
+
+[![Back-end](https://skillicons.dev/icons?i=java,spring,postgres,mysql,docker)](https://skillicons.dev)
 
 **Front-end**
 
-![JavaScript](https://img.shields.io/badge/JavaScript-222222?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![TypeScript](https://img.shields.io/badge/TypeScript-222222?style=for-the-badge&logo=typescript&logoColor=3178C6)
-![React](https://img.shields.io/badge/React-222222?style=for-the-badge&logo=react&logoColor=61DAFB)
-![HTML5](https://img.shields.io/badge/HTML5-222222?style=for-the-badge&logo=html5&logoColor=E34F26)
-![CSS3](https://img.shields.io/badge/CSS3-222222?style=for-the-badge&logo=css3&logoColor=1572B6)
+[![Front-end](https://skillicons.dev/icons?i=js,ts,react,html,css)](https://skillicons.dev)
 
-**Mobile**
+**Mobile e ferramentas**
 
-![Kotlin](https://img.shields.io/badge/Kotlin-222222?style=for-the-badge&logo=kotlin&logoColor=7F52FF)
-![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-222222?style=for-the-badge&logo=jetpackcompose&logoColor=4285F4)
+[![Mobile e ferramentas](https://skillicons.dev/icons?i=kotlin,androidstudio,git,idea,vscode)](https://skillicons.dev)
 
-**Ferramentas**
+</div>
 
-![Git](https://img.shields.io/badge/Git-222222?style=for-the-badge&logo=git&logoColor=F05032)
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-222222?style=for-the-badge&logo=intellijidea&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-222222?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC)
-![Android Studio](https://img.shields.io/badge/Android_Studio-222222?style=for-the-badge&logo=androidstudio&logoColor=3DDC84)
-![NetBeans](https://img.shields.io/badge/NetBeans-222222?style=for-the-badge&logo=apachenetbeanside&logoColor=1B6AC6)
+## 🎓 Formação
 
-## 📚 Formação
+| Curso | Onde | Conteúdo |
+|---|---|---|
+| **Técnico em Informática** | UFCI-MG | Formação técnica |
+| **Bootcamp Itaú** | Itaú | Java com Inteligência Artificial |
+| **Java + Spring Boot** | Udemy | APIs REST, JPA, JWT e OAuth2 |
+| **Formação Front-end** | Udemy | HTML, CSS, JavaScript e React |
+| **Formação Engenheiro de IA** | Udemy | IA Generativa na prática |
 
-- 🎓 **Técnico em Informática** · UFCI-MG
-- ☕ **Bootcamp Itaú** · Java com Inteligência Artificial
-- 📘 **Java + Spring Boot** · Udemy (APIs REST, JPA, JWT e OAuth2)
-- 🎨 **Formação Front-end** · Udemy (HTML, CSS, JavaScript e React)
-- 🤖 **Formação Engenheiro de IA** · Udemy (Formação Engenheiro de IA Generativa 2027: IA na Prática)
+## 📫 Vamos conversar?
 
----
+Pode falar comigo sobre **Java, Spring Boot, APIs REST e banco de dados** pelo [LinkedIn](https://www.linkedin.com/in/thierry-henry-moreira-pimenta-silva-5a1802433/).
 
 <div align="center">
 
 *Aprendendo, desenvolvendo e evoluindo um projeto de cada vez.*
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,50:7B2FF7,100:FF8C42&height=120&section=footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F0C29,50:302B63,100:7B2FF7&height=120&section=footer" />
 
 </div>
